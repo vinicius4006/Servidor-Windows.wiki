@@ -1,1 +1,64 @@
-Welcome to the Servidor-Windows wiki!
+# Quem sou eu ?
+<p align="center">
+  <img src="https://img.freepik.com/vetores-premium/homem-trabalhando-na-ilustracao-em-vetor-computador-dos-desenhos-animados-vetor-isolado-conceito-de-tecnologia-de-pessoas-estilo-flat-cartoon_138676-2024.jpg" width="300" />
+</p>
+
+Eu me chamo [Vinicius Silva Rodrigues França](https://github.com/vinicius4006), sou estudante de Ciência da Computação do [Instituto Federal de Ciência, Educação e Tecnologia do Maranhão](https://imperatriz.ifma.edu.br/) e neste exato momento `05/2023` me encontro no **7º Período** e também trabalho com desenvolvimento de software utilizando React e Go(_uma linguagem fantástica de se trabalhar diga-se de passagem_).
+
+> Acredito que se o Batman escolhesse uma linguagem pra trabalhar...
+
+<p align="center">
+  <img src="https://pbs.twimg.com/media/FcR5r16XwAI_zMU.jpg" width="400" />
+</p>
+
+# Sobre o Projeto
+
+Esse é um projeto da matéria Redes II ou Laboratório de Redes como preferir do meu curso como foi citado acima para realizar a construção de um servidor web completo com Windows Server e ainda por cima ensinar aqueles que querem montar o seu em casa. Quem nos ajudou nessa jornada foi o nosso professor e docente [Paulo Henrique Barbosa](https://github.com/agenteph) e claro nossos colegas também estão nessa jornada, em cada encontro trocamos informações e compartilhamos ideias.
+
+> Confira também o trabalho de alguns deles. (_Excelentes trabalhos por sinal_)
+
+
+# Como começar?
+
+É interessante saber como começar, do que precisa e tudo mais.
+
+## Requisitos
+
+* Conhecimento básico de informática
+* Computador ou notebook com pelo menos 4GB de RAM
+* Coragem
+* Saber se virar
+* Vontade de aprender
+
+Se você tiver o último requisito eu tenho um _spoiler_ pra você:
+
+> Você consegue gerar os outros requisitos só com o último, então fica comigo até o final e vamos que vamos.
+
+![garra](https://culturahero.files.wordpress.com/2011/03/40137492950364535325.gif)
+
+## Programas Necessários
+
+### Windows Server
+
+Windows Server é o Windows como conhecemos e é voltado para servidores, diferente do servidor com Linux ele possui opções para interface gráfica no qual iremos utilizar.
+
+> Como instalá-lo e utilizá-lo você verá no decorrer dos tópicos.
+
+Pra saber mais a respeito disso [Windows Server](https://canaltech.com.br/windows/o-que-e-windows-server/)
+
+### VirtualBox
+
+É um software de virtualização, como assim? Ele permite que você instale um sistema operacional dentro de outro, massa demais né? Estamos falando de algo que nos permite ter dentro do Windows 10 por exemplo, o Windows 7, Ubuntu e por aí vai. Nosso objetivo não é prolongar, então se você não sabe como instalar e manusear segue um tutorial fantástico de como baixar e usar.
+
+> [Como criar uma máquina virtual no Virtual Box](https://tecnoblog.net/responde/como-criar-uma-maquina-virtual-virtualbox/)
+
+Caso só queira o link para baixar a última versão do Virtual Box
+
+> [Virtual Box](https://www.virtualbox.org/)
+
+
+
+
+
+
+
