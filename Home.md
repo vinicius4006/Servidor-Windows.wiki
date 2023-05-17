@@ -40,7 +40,7 @@ Se você tiver o último requisito eu tenho um _spoiler_ pra você:
 
 ### Windows Server
 
-Windows Server é o Windows como conhecemos e é voltado para servidores, diferente do servidor com Linux ele possui opções para interface gráfica no qual iremos utilizar.
+Windows Server é o Windows como conhecemos porém um pouco diferente pois é voltado para servidores, diferente do servidor com Linux ele possui opções para interface gráfica no qual iremos utilizar.
 
 > Como instalá-lo e utilizá-lo você verá no decorrer dos tópicos.
 
