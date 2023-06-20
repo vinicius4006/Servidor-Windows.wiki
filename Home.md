@@ -17,6 +17,11 @@ Esse é um projeto da matéria Redes II ou Laboratório de Redes como preferir d
 
 > Confira também o trabalho de alguns deles. (_Excelentes trabalhos por sinal_)
 
+* [Wenderson Oliveira](https://github.com/wendersoon/WindowsServer)
+* [Elvis Almeida](https://github.com/Elvis-Almeida/Elvis-Almeida-Servidor-Windows)
+* [Benjamim Borges](https://github.com/BenjamimBorges/Windows_Server/wiki)
+* [Jônatas Mota](https://github.com/jonatasmota404/windows-server/wiki)
+* [José Vicente Lima Garros](https://github.com/VincentGarros/WindowsServer/wiki)
 
 # Como começar?
 
